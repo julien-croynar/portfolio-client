@@ -1,0 +1,17 @@
+<div class="experience-card">
+  <div class="experience-content">
+    <div class="experience-header">
+      <div class="title-group">
+        <h3>{{ info().title }}</h3>
+        <p class="sub">{{ info().subTitle }}</p>
+      </div>
+      <span class="date-badge">{{ info().startDate }} - {{ info().endDate}}</span>
+    </div>
+    @if (info().description !== ''){
+      <p class="experience-desc">
+        {{info().description}}
+      </p>
+    }
+
+  </div>
+</div>

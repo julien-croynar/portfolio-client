@@ -1,0 +1,31 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.experience-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.experience-header {
+  max-width: 50rem;
+
+  .experience-desc {
+    font-size: 1.05rem;
+    color: var(--color-slate);
+    line-height: 1.7;
+    margin-top: 1.5rem;
+  }
+}
+
+.experience-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 50rem;
+  width: 100%;
+  animation: var(--animation-content);
+
+}

@@ -1,0 +1,22 @@
+<div class="projects-page">
+  <header class="page-header">
+    <h1 class="page-title">Mes <em>projets</em></h1>
+    <p class="page-description">
+      Découvrez une sélection de mes travaux : des applications web full stack aux expériences interactives sur moteurs de jeu,
+      illustrant ma capacité à concevoir des solutions techniques sur mesure.
+    </p>
+  </header>
+
+  <app-tabs
+    [tabList]="tabList"
+    [(activeTab)]="activeTab"
+  ></app-tabs>
+
+  <div class="tab-content-container">
+    @switch (activeTab().direction) {
+      @case ('APPS') { <app-project-carousel [projects]="apps()" /> }
+      @case ('GAMES') { <app-project-carousel [projects]="games()" /> }
+      @case ('OTHER') { <app-project-carousel [projects]="others()" /> }
+    }
+  </div>
+</div>

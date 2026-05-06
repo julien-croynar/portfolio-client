@@ -1,0 +1,7 @@
+@if (projects().length === 0) {
+  <span>Pas de projets pour l'instant</span>
+} @else {
+  @for (project of projects();track project.id){
+    <app-project-card [project]="project"></app-project-card>
+  }
+}

@@ -1,0 +1,24 @@
+<section class="skills-overview">
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="header-content">
+      <h2 class="section-title">Stack Technique</h2>
+      <p class="section-desc">
+        Une sélection des technologies que je maîtrise pour bâtir des solutions robustes, de l'architecture serveur à l'expérience utilisateur.
+      </p>
+    </div>
+
+    <div class="skills-display">
+      @for (skill of featuredSkills(); track skill.name) {
+        <app-badge [skill]="skill"/>
+      }
+    </div>
+
+    <div class="footer-action">
+      <a routerLink="/about" class="link-animated">
+        <span>Explorer mes compétences</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+<section class="container">
+  <div class="section-header">
+    <div class="header-text">
+      <h2 class="section-title">Projets Récents</h2>
+      <p class="section-desc">
+        Une sélection de mes travaux illustrant mon expertise dans la création d'applications web modernes et d'expériences interactives.
+      </p>
+    </div>
+    <a routerLink="/projects" class="link-animated">
+      <span>Voir tous mes projets</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+    </a>
+  </div>
+
+  <div class="projects-grid">
+    @for (project of featuredProject(); track project.title) {
+      <app-featured-project-card [project]="project"></app-featured-project-card>
+    }
+  </div>
+</section>

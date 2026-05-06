@@ -1,0 +1,54 @@
+<section class="hero-section">
+  <div class="hero-container">
+    <div class="hero-content">
+      <app-available-badge/>
+      <h1 class="hero-title">
+        <span class="text-gradient">Développeur</span>
+        <span class="text-muted"> Full </span><br>
+        <span class="text-gradient">Stack</span>
+      </h1>
+      <p class="hero-desc">
+        <span class="highlight">{{ contactService.FULL_NAME }}</span>
+        — Développeur Full Stack. Ma force réside dans ma polyvalence : je maîtrise l'intégralité de la chaîne de production, du déploiement <span class="highlight">Backend</span>
+        à l'interactivité du <span class="highlight">Frontend</span>, sans jamais négliger l'esthétique et le <span class="highlight">Design</span>.
+      </p>
+
+      <div class="action-buttons">
+        <a href="{{contactService.CV}}" target="_blank" class="btn btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Consulter mon CV
+        </a>
+        <a class="btn btn-secondary group" routerLink="/contact" routerLinkActive="on">
+          Me recruter
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </a>
+      </div>
+
+      <app-contact-connect/>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-wrapper">
+        <div class="image-mask">
+          <img src="profile.jpg" alt="{{contactService.FULL_NAME}}" class="profile-img">
+        </div>
+        <svg class="ring-svg" fill="transparent" viewBox="0 0 506 506" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="circleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7dd3fc"></stop>
+              <stop offset="100%" stop-color="#2e5a8a"></stop>
+            </linearGradient>
+          </defs>
+          <circle cx="253" cy="253" r="240" stroke="url(#circleGradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30 20 100 40 10 50"></circle>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span class="scroll-text">Scroll</span>
+    <div class="mouse-body">
+      <div class="mouse-wheel"></div>
+    </div>
+  </div>
+</section>

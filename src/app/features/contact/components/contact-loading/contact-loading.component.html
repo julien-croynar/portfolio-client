@@ -1,0 +1,32 @@
+<div class="modal-overlay animate-fade-in">
+  <div class="modal-content">
+
+    @switch (sendingState()){
+      @case ("sending"){
+        <div class="spinner"></div>
+        <h3>Envoi en cours...</h3>
+        <p>Veuillez patienter pendant l'envoi de votre message.</p>
+      }
+      @case ("success"){
+        <div class="success-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        </div>
+        <h3>Message envoyé !</h3>
+        <p>Merci de m'avoir contacté. Je vous répondrai très vite.</p>
+        <button class="btn btn-primary" (click)="close()">Fermer</button>
+      }
+      @case ("failed"){
+        <div class="error-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="15" y1="9" x2="9" y2="15"></line>
+            <line x1="9" y1="9" x2="15" y2="15"></line>
+          </svg>
+        </div>
+        <h3 class="text-error">Erreur d'envoi</h3>
+        <p>Une erreur est survenue. Merci de réessayer ultérieurement.</p>
+        <button class="btn btn-retry" (click)="close()">Réessayer</button>
+      }
+    }
+  </div>
+</div>

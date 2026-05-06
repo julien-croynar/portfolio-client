@@ -1,0 +1,16 @@
+<div class="skills-wrapper">
+  <header class="skills-header">
+    <h2 class="section-title">Stack Technique</h2>
+    <p class="skills-desc">
+      Un aperçu complet de mon arsenal technique, allant des frameworks frontend modernes aux architectures backend robustes,
+      en passant par les moteurs de rendu temps réel. Ma maîtrise de ces outils me permet de concevoir des solutions
+      performantes et adaptées à chaque problématique métier.
+    </p>
+  </header>
+
+  <div class="skills-grid">
+    @for (skill of skills(); track skill.name) {
+      <app-badge [skill]="skill"></app-badge>
+    }
+  </div>
+</div>

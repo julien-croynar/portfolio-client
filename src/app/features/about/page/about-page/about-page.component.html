@@ -1,0 +1,23 @@
+<div class="about-page">
+  <header class="page-header">
+    <h1 class="page-title">Conception <em>& Développement</em></h1>
+    <p class="page-description">
+      Parcourez <strong>mes compétences</strong> et <strong>mes expériences acquises</strong> en entreprise, reflétant
+      ma capacité à m'adapter à des environnements techniques variés et exigeants.
+    </p>
+  </header>
+
+  <app-tabs
+    [tabList]="tabList"
+    [(activeTab)]="activeTab"
+  ></app-tabs>
+
+  <div class="tab-content-container">
+    @switch (activeTab().direction) {
+      @case ('education') { <app-education /> }
+      @case ('experience') { <app-experience /> }
+      @case ('skills') { <app-skills-details /> }
+      @case ('info') { <app-personal-overview /> }
+    }
+  </div>
+</div>

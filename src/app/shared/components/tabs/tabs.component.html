@@ -1,0 +1,10 @@
+<div class="tabs-container">
+  @for (tab of tabList(); track tab.title) {
+    <button
+      (click)="onTabClick(tab)"
+      class="tab-btn"
+      [class.active]="activeTab()?.title === tab.title">
+      {{ tab.title }}
+    </button>
+  }
+</div>

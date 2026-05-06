@@ -1,0 +1,17 @@
+<div class="experience-wrapper">
+  <header class="experience-header">
+    <h2 class="section-title">Expériences</h2>
+    <p class="experience-desc">
+      Mes différentes expériences m'ont permis d'explorer des stacks techniques variées et d'intervenir sur des domaines
+      allant du Web applicatif au Développement logiciel temps réel. Cette polyvalence est aujourd'hui ma force pour
+      m'adapter rapidement à tout type de projet. Voici le détail de mes missions :
+    </p>
+  </header>
+  <div class="experience-grid">
+@for (experience of allExperiences();track experience.title){
+  @if (experience.type === 'pro'){
+    <app-experience-info [info]="experience"></app-experience-info>
+  }
+}
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<a (click)="redirectToProject()" class="project-link">
+  <div class="card-container group">
+    <div class="media-box">
+      <app-project-image-carousel [medias]="project().medias" [id]="project().id" />
+    </div>
+    <div class="content-box">
+      <div class="category-wrapper">
+        <span class="chip">{{ project().category }}</span>
+      </div>
+      <div class="text-content">
+        <h3 class="project-title">{{ project().title }}</h3>
+        <p class="project-description">{{project().shortDescription}}</p>
+      </div>
+    </div>
+  </div>
+</a>

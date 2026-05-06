@@ -1,0 +1,57 @@
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 7.5rem;
+
+  &:hover {
+    .icon-box {
+      border-color: var(--color-ice);
+      background: rgba(var(--color-ice-rgb), 0.1);
+      transform: translateY(-5px);
+      box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(var(--color-ice-rgb), 0.2);
+
+      i {
+        color: var(--color-snow) !important;
+        filter: drop-shadow(0 0 8px var(--color-ice));
+      }
+    }
+
+    .skill-name {
+      color: var(--color-snow);
+    }
+  }
+}
+
+.icon-box {
+  width: 5rem;
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-abyss);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  i {
+    font-size: 2.5rem;
+    color: var(--color-slate) !important;
+    transition: all var(--transition-smooth);
+  }
+}
+
+.skill-name {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-slate);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: center;
+  transition: color var(--transition-fast);
+}

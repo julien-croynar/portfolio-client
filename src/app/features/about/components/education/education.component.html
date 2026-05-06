@@ -1,0 +1,18 @@
+<div class="education-wrapper">
+  <header class="education-header">
+    <h2 class="section-title">Formation</h2>
+    <p class="education-desc">
+      Mon parcours académique est défini par une double culture : une base solide en informatique fondamentale acquise à
+      <strong>l'Université Lyon 1</strong>, complétée par une expertise spécialisée en <strong>programmation de jeux vidéo</strong>.
+      En dessous le détail de mon parcours :
+    </p>
+  </header>
+
+  <div class="education-grid">
+    @for (experience of allExperiences(); track experience.title) {
+      @if (experience.type === 'school') {
+        <app-experience-info [info]="experience"></app-experience-info>
+      }
+    }
+  </div>
+</div>

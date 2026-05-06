@@ -1,0 +1,50 @@
+:host {
+  display: block;
+}
+
+.projects-page {
+  max-width: 62.5rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 4rem;
+
+  .page-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    color: var(--color-snow);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.03em;
+
+    em {
+      font-style: normal;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .page-description {
+    font-size: 1.1rem;
+    color: var(--color-slate);
+    max-width: 50rem;
+    margin: 0 auto;
+    line-height: 1.8;
+
+    strong {
+      color: var(--color-snow);
+      font-weight: 600;
+    }
+  }
+}
+
+.tab-content-container {
+  margin-top: 2rem;
+  min-height: 25rem;
+  animation: var(--animation-content);
+}
+

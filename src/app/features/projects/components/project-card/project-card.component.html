@@ -1,0 +1,29 @@
+<article class="card">
+  <app-project-image-carousel
+    [medias]="project().medias"
+    [id]="project().id"
+  ></app-project-image-carousel>
+
+  <div class="card-content">
+    <div class="header-content">
+      <h3 class="title">{{ project().title }}</h3>
+      <span class="date-badge">{{ project().date }}</span>
+    </div>
+
+    <div class="stack-container">
+      @if (project().stack.length > 4){
+        @for (tech of project().stack | slice:0:4; track tech) {
+          <span class="tech-badge">{{ tech }}</span>
+        }
+        <span class="tech-badge more-badge">+{{ project().stack.length - 4 }}</span>
+
+      } @else {
+        @for (tech of project().stack; track tech) {
+          <span class="tech-badge">{{ tech }}</span>
+        }
+      }
+
+    </div>
+    <p class="description">{{ project().shortDescription }}</p>
+  </div>
+</article>
